@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abtrekkers.in/sitemap.xml

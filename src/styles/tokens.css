@@ -1,0 +1,35 @@
+:root {
+  /* Primary Brand Palette */
+  --color-forest: #173D32;
+  --color-evergreen: #102820;
+  --color-evergreen-deep: #0B1B16;
+  --color-cream: #F6F4EC;
+  --color-cream-alt: #EFECE1;
+  --color-sand: #D8C9AA;
+  --color-olive: #7B8B65;
+  --color-charcoal: #202723;
+  --color-muted: #55605A;
+  --color-border: #DDD7C7;
+  --color-border-dark: rgba(216, 201, 170, 0.18);
+
+  /* Restrained Earthy Terracotta Accent for Primary CTAs */
+  --color-accent: #C7622C;
+  --color-accent-hover: #AE5120;
+
+  /* Typography */
+  --font-heading: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-editorial: 'Playfair Display', Georgia, serif;
+
+  /* Radii & Shadows */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --shadow-soft: 0 10px 30px rgba(16, 40, 32, 0.08);
+  --shadow-hover: 0 18px 42px rgba(16, 40, 32, 0.14);
+
+  /* Layout */
+  --container-max: 1440px;
+  --section-pad: clamp(2.5rem, 4.5vw, 4rem);
+  --nav-height: 78px;
+}
